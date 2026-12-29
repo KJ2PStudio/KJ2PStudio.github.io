@@ -1,5 +1,2 @@
-# Google AdMob (เปลี่ยน pub-xxxxxxxxxxxxxxxx เป็น Publisher ID ของคุณ)
-google.com, ca-app-pub-6174988756902539, DIRECT, f08c47fec0942fa0
-
-# Unity Ads (คัดลอกรายการล่าสุดจากหน้า Unity Monetization Dashboard)
-unity.com, 800555451, DIRECT, 96c5360260714492
+google.com, pub-6174988756902539, DIRECT, f08c47fec0942fa0
+unity.com, UNITY_PUBLISHER_ID, DIRECT, 96c5360260714492
