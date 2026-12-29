@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "brushes": [
+    {
+      "id": "brush_sparkle_star",
+      "name": "Sparkle Star Pen",
+      "is_premium": true,
+      "spacing": 0.45,
+      "softness": 0.0,
+      "scatter": 0.35,
+      "tip_url": "https://YOUR_GITHUB_USERNAME.github.io/smartdraw-config/assets/brushes/star_tip.png"
+    },
+    {
+      "id": "brush_pastel_chalk",
+      "name": "Cozy Pastel Chalk",
+      "is_premium": false,
+      "spacing": 0.12,
+      "softness": 0.35,
+      "scatter": 0.08,
+      "tip_url": ""
+    }
+  ],
+  "fonts": [
+    {
+      "id": "font_cute_thai_round",
+      "name": "Cute Thai Round",
+      "is_premium": false,
+      "file_url": "https://YOUR_GITHUB_USERNAME.github.io/smartdraw-config/assets/fonts/cute_thai_round.ttf"
+    },
+    {
+      "id": "font_kawaii_bubble",
+      "name": "Kawaii Bubble",
+      "is_premium": true,
+      "file_url": "https://YOUR_GITHUB_USERNAME.github.io/smartdraw-config/assets/fonts/kawaii_bubble.ttf"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "stk_cat_heart",
+      "name": "Neko Heart",
+      "pack_name": "Kawaii Cats",
+      "is_premium": false,
+      "image_url": "https://YOUR_GITHUB_USERNAME.github.io/smartdraw-config/assets/stickers/cat_heart.png"
+    },
+    {
+      "id": "stk_sparkle_ribbon",
+      "name": "Pink Ribbon",
+      "pack_name": "Pastel Deco",
+      "is_premium": true,
+      "image_url": "https://YOUR_GITHUB_USERNAME.github.io/smartdraw-config/assets/stickers/sparkle_ribbon.png"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adsEnabled": true,
+  "activeProvider": "ADMOB",
+  "fallbackProvider": "UNITY_ADS",
+  "interstitialCooldownSec": 180,
+  "admob": {
+    "bannerId": "ca-app-pub-6174988756902539/6416284707",
+    "interstitialId": "ca-app-pub-6174988756902539/7704802295",
+    "rewardedId": "ca-app-pub-6174988756902539/6033141321"
+  },
+  "unity": {
+    "gameId": "800555451",
+    "testMode": false,
+    "bannerPlacement": "Banner_Android",
+    "interstitialPlacement": "Interstitial_Android",
+    "rewardedPlacement": "Rewarded_Android"
+  }
+}
